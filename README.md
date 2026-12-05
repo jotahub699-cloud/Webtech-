@@ -88,4 +88,4 @@ Use o WebTech somente em dispositivos e redes próprios ou com autorização exp
 
 ## Licença
 
-Este projeto está disponibilizado sob a licença MIT. Consulte `LICENSE`.
+Este projeto está disponibilizado sob a licença MIT. Consulte `LICENSE`. (por favor não use ainda está em Beta)
