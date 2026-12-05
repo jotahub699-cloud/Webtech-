@@ -35,8 +35,6 @@ cd WebTech
 python main.py
 ```
 
-Substitua `SEU-USUARIO` pelo seu nome de usuário do GitHub e ajuste o endereço do repositório, se necessário.
-
 Para executar apenas o diagnóstico:
 
 ```bash
