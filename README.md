@@ -30,7 +30,7 @@ Instale o Termux por uma fonte confiável e abra o terminal:
 ```bash
 pkg update && pkg upgrade -y
 pkg install python git iputils -y
-git clone https://github.com/jotahub699-cloud/WebTech.git
+git clone https://github.com/jotahub699-cloud/Webtech-.git
 cd WebTech
 python main.py
 ```
@@ -46,7 +46,7 @@ python main.py --diagnose
 ```bash
 sudo apt update
 sudo apt install python3 git iputils-ping -y
-git clone https://github.com/jotahub699-cloud/WebTech.git
+git clone https://github.com/jotahub699-cloud/Webtech-.git
 cd WebTech
 python3 main.py
 ```
